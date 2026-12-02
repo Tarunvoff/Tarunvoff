@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="240" viewBox="0 0 380 240" role="img" aria-label="Animated AI and security core: neural layers, evaluation, and defense">
+<style>
+.o1{transform-origin:190px 110px;animation:spin 14s linear infinite}
+.o2{transform-origin:190px 110px;animation:spin 9s linear infinite reverse}
+.pulse{transform-origin:190px 110px;animation:pu 2.4s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pu{0%,100%{transform:scale(.94);opacity:.75}50%{transform:scale(1.06);opacity:1}}
+@media (prefers-reduced-motion:reduce){.o1,.o2,.pulse{animation:none}}
+</style>
+<defs>
+<radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c4b5fd"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0.5" y="0.5" width="379" height="239" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="190" cy="110" r="82" fill="url(#core)" opacity=".22"/>
+<g class="o1">
+<circle cx="190" cy="110" r="72" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="8 8"/>
+<circle cx="190" cy="38" r="4.5" fill="#a78bfa"/>
+<circle cx="262" cy="110" r="4.5" fill="#38bdf8"/>
+</g>
+<g class="o2">
+<circle cx="190" cy="110" r="52" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="5 7"/>
+<circle cx="138" cy="110" r="4" fill="#3fb950"/>
+<circle cx="190" cy="162" r="4" fill="#f2cc60"/>
+</g>
+<g class="pulse">
+<polygon points="190,74 220,90 220,122 190,144 160,122 160,90" fill="#7c3aed" fill-opacity=".22" stroke="#a78bfa" stroke-width="2"/>
+<circle cx="190" cy="109" r="10" fill="#c4b5fd"/>
+</g>
+<text x="190" y="210" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#1f2328">BUILD · BREAK · EVALUATE · HARDEN</text>
+<text x="190" y="226" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#57606a">models &amp; agents tested against failure modes</text>
+</svg>
