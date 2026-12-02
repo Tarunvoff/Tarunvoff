@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="230" viewBox="0 0 410 230" role="img" aria-label="llm: 50M-Parameter LLM">
+<style>
+.flow{stroke-dasharray:5 6;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+.bld{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.flow,.bld{animation:none}}
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker></defs>
+<rect x="0.5" y="0.5" width="409" height="229" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="20" y="32" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b949e">Tarunvoff/<tspan fill="#e6edf3" font-weight="700">llm</tspan></text>
+<circle class="bld" cx="322" cy="28" r="4" fill="#a78bfa" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="332" y="32" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a78bfa">building</text>
+<text x="20" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">50M-Parameter LLM</text>
+<text x="20" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#8b949e">Custom transformer built from scratch in PyTorch —</text>
+<text x="20" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#8b949e">own BPE tokenizer, attention blocks, and training.</text>
+<rect x="20" y="142" width="98" height="32" rx="8" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="69" y="162" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#e6edf3">Tokenizer</text>
+<line class="flow" x1="119" y1="158" x2="152" y2="158" stroke="#8b949e" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="155" y="142" width="98" height="32" rx="8" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="204" y="162" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#e6edf3">50M Transf.</text>
+<line class="flow" x1="254" y1="158" x2="287" y2="158" stroke="#8b949e" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="290" y="142" width="98" height="32" rx="8" fill="none" stroke="#3fb950" stroke-width="1.5"/>
+<text x="339" y="162" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#e6edf3">Inference</text>
+<text x="20" y="206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#6e7681">PyTorch · custom architecture · from-scratch</text>
+</svg>
