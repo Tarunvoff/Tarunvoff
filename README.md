@@ -194,11 +194,11 @@ $ cat notes.txt
 <h3>Recently pushed</h3>
 <!-- recent_pushes starts -->
 
+- [AI_SECURA](https://github.com/Tarunvoff/AI_SECURA) — Python project · 2026-12-10
 - [Solution-Challenge-Vision-Forage](https://github.com/Tarunvoff/Solution-Challenge-Vision-Forage) — VISION FORAGE - GDG SOLUTION CHALLENGE · 2026-12-08
 - [RAG-BASED-DOCUMENT-QUERY](https://github.com/Tarunvoff/RAG-BASED-DOCUMENT-QUERY) — Python project · 2026-12-08
 - [APK-SHIELD](https://github.com/Tarunvoff/APK-SHIELD) — TypeScript project · 2026-12-06
 - [ACTSHIELD-WEBSITE-](https://github.com/Tarunvoff/ACTSHIELD-WEBSITE-) — ACTSHIELD · 2026-12-02
-- [EVALOS](https://github.com/Tarunvoff/EVALOS) — Python project · 2026-11-28
 
 <!-- recent_pushes ends -->
 
